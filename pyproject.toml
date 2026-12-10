@@ -1,7 +1,7 @@
 [project]
 name = "housing"
 version = "0.1.0"
-description = "Add your description here"
+description = "Holdout price modeling baseline for Ames Housing"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
